@@ -1,4 +1,12 @@
-<!doctype html>
+"@type": "VideoObject",
+      "name": "4-14 and Sinking: Should the Clippers SELL Everything Before It's Too Late?",
+      "description": "Six straight losses and a 4-14 start. LA Clipper Intel breaks down the Rockets, Grizzlies and Pelicans losses, the paint numbers behind the slide, the case to sell before the Feb. 11 trade deadline versus holding the line, and a fun-GM verdict.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TG7_5KQzp7A/hqdefault.jpg",
+      "uploadDate": "2026-11-28T09:05:52-08:00",
+      "duration": "PT11M17S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/TG7_5KQzp7A",
+      "contentUrl": "https://www.youtube.com/watch?v=TG7_5KQzp7A",
+      <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -409,9 +417,9 @@
   }catch(e){}
 
   var takes=[
+    ["Sell or Hold?","4-14 and Sinking: Should the Clippers Sell Everything?","Six straight losses, and Marc Stein reports LA is a \"certain seller\" before the Feb. 11 deadline. But last year's team started 6-21 and still finished 42-40. I argue both sides, dig into the paint numbers behind the slide, and give my fun-GM verdict.","https://www.youtube.com/watch?v=TG7_5KQzp7A"],
     ["Second-Half Collapse","Minus 90 After Halftime: Why the Clippers Fold Late","I went through ESPN's play-by-play for the first 15 games: -6 in first halves, -90 in second halves. It isn't turnovers or threes. After the break, opponents get 45 more shots at the rim and 57 more free throws. Here's what I'd change.","https://www.youtube.com/watch?v=s2sjkMUu0Ag"],
-    ["Game Night","Outscored by 37 in Fourth Quarters: Can Ingram Fix It?","Filmed before Ingram's debut: the Clippers had been outscored by 37 in fourth quarters, so I asked whether a real closer flips those late collapses. He debuted with 16 in a 116-104 loss at Houston. Was I right?","https://www.youtube.com/watch?v=EY7TtjxyxlY"],
-    ["Ingram Debate","4-10 and Desperate: Can Ingram Save This Season?","Before Ingram's Nov 23 debut, I ran the numbers he walked into, argued both sides, and gave my fun-GM verdict on whether the Kawhi trade centerpiece can dig LA out of 4-10.","https://www.youtube.com/watch?v=G8sHNHm-fOA"]
+    ["Game Night","Outscored by 37 in Fourth Quarters: Can Ingram Fix It?","Filmed before Ingram's debut: the Clippers had been outscored by 37 in fourth quarters, so I asked whether a real closer flips those late collapses. He debuted with 16 in a 116-104 loss at Houston. Was I right?","https://www.youtube.com/watch?v=EY7TtjxyxlY"]
   ];
   document.getElementById('takegrid').innerHTML = takes.map(function(t){
     return '<div class="takecard"><div class="kicker">'+t[0]+'</div><h3>'+t[1]+'</h3><p>'+t[2]+'</p><a class="more" href="'+t[3]+'" target="_blank" rel="noopener">Watch on YouTube →</a></div>';
@@ -445,14 +453,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-11-27)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-11-28)
   var reels=[
+    ["avq1d0q4rg0","Pelicans 105, Clippers 104: Bullied in the Paint"],
+    ["ZjaQm9sxoMc","Niederhauser Is Back: Does Isaiah Jackson Still Start?"],
+    ["7nKYyprXXs0","The Trade That Brought Ron Harper to LA"],
+    ["457erkL5McE","3 Fun GM Fixes for the Clippers' Second Halves"],
     ["mThxvtnfN5U","+86 at the Rim After Halftime: Where Clippers Games Are Lost"],
-    ["OsAWqCjCgfE","Even at Halftime, Minus 90 After: The Clippers' Second-Half Problem"],
-    ["O0y8sHHok_g","When Dominique Wilkins Played for the Clippers"],
-    ["q7IEaYktHfA","Clippers 97, Grizzlies 115: Never Led Once"],
-    ["P-wqYf3dIVU","Fun GM: Should the Clippers Trade Darius Garland?"],
-    ["a2osM_wCZ_A","Ingram's Back: X-Factor or Too Late?"]
+    ["O0y8sHHok_g","When Dominique Wilkins Played for the Clippers"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
@@ -463,10 +471,10 @@
   }).join('');
 
   var vids=[
+    ["TG7_5KQzp7A","4-14 and Sinking: Should the Clippers SELL Everything Before It's Too Late?","11:17"],
     ["s2sjkMUu0Ag","Even at Halftime, Minus 90 After: Why Do the Clippers COLLAPSE in Second Halves?","13:02"],
     ["EY7TtjxyxlY","Outscored by 37 in Fourth Quarters: Can Ingram SAVE the Clippers Tonight?","12:50"],
-    ["G8sHNHm-fOA","4-10 and Desperate: Can Brandon Ingram SAVE the Clippers' Season?","12:02"],
-    ["PaHoU3FTuH0","Clippers Bench Is Winning, Starters Aren't: Lineup Deep Dive + How to Survive Wembanyama","10:21"]
+    ["G8sHNHm-fOA","4-10 and Desperate: Can Brandon Ingram SAVE the Clippers' Season?","12:02"]
   ];
   var yp=document.getElementById('yplayer');
   yp.setAttribute('data-yt',vids[0][0]); yp.setAttribute('data-title',vids[0][1]);
