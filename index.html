@@ -453,14 +453,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-11-28)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-11-29)
   var reels=[
+    ["rFRKi9S5NdQ","Outscored by 180 in the Paint: Why Are the Clippers 4-14?"],
+    ["Ic2bdwvaitc","4-14 and a 'Certain Seller': Should the Clippers Sell Now?"],
+    ["HC3MDWPbVh8","On This Day 1980: Michael Brooks Leads Clippers Past Sonics"],
+    ["NPG6B5KWgAk","The Wild Story of Clipper Darrell"],
     ["avq1d0q4rg0","Pelicans 105, Clippers 104: Bullied in the Paint"],
-    ["ZjaQm9sxoMc","Niederhauser Is Back: Does Isaiah Jackson Still Start?"],
-    ["7nKYyprXXs0","The Trade That Brought Ron Harper to LA"],
-    ["457erkL5McE","3 Fun GM Fixes for the Clippers' Second Halves"],
-    ["mThxvtnfN5U","+86 at the Rim After Halftime: Where Clippers Games Are Lost"],
-    ["O0y8sHHok_g","When Dominique Wilkins Played for the Clippers"]
+    ["ZjaQm9sxoMc","Niederhauser Is Back: Does Isaiah Jackson Still Start?"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
