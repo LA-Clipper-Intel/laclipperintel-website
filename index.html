@@ -453,14 +453,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-11-29)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-11-30)
   var reels=[
+    ["-BjxatZI0CQ","Warriors 105, Clippers 103: Blew a 16-Point Lead"],
+    ["LKXpz58sZFE","Clippers Stat of the Day: 4-5 Home, 0-9 Road"],
+    ["7kADB1kDTDI","My Fun GM Verdict: Sell Smart, Not a Fire Sale"],
     ["rFRKi9S5NdQ","Outscored by 180 in the Paint: Why Are the Clippers 4-14?"],
     ["Ic2bdwvaitc","4-14 and a 'Certain Seller': Should the Clippers Sell Now?"],
-    ["HC3MDWPbVh8","On This Day 1980: Michael Brooks Leads Clippers Past Sonics"],
-    ["NPG6B5KWgAk","The Wild Story of Clipper Darrell"],
-    ["avq1d0q4rg0","Pelicans 105, Clippers 104: Bullied in the Paint"],
-    ["ZjaQm9sxoMc","Niederhauser Is Back: Does Isaiah Jackson Still Start?"]
+    ["HC3MDWPbVh8","On This Day 1980: Michael Brooks Leads Clippers Past Sonics"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
