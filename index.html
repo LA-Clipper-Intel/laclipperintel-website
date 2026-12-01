@@ -456,14 +456,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-11-30)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-12-01)
   var reels=[
-    ["-BjxatZI0CQ","Warriors 105, Clippers 103: Blew a 16-Point Lead"],
-    ["LKXpz58sZFE","Clippers Stat of the Day: 4-5 Home, 0-9 Road"],
-    ["7kADB1kDTDI","My Fun GM Verdict: Sell Smart, Not a Fire Sale"],
-    ["rFRKi9S5NdQ","Outscored by 180 in the Paint: Why Are the Clippers 4-14?"],
-    ["Ic2bdwvaitc","4-14 and a 'Certain Seller': Should the Clippers Sell Now?"],
-    ["HC3MDWPbVh8","On This Day 1980: Michael Brooks Leads Clippers Past Sonics"]
+    ["kz6A5lomNQM","6 Losses After Leading by 10+: What Is Happening?"],
+    ["SZBZmk2-L4Q","Clippers Blew a 16-Point Lead AGAIN"],
+    ["Up2YaRU62SU","Ingram + Garland: It's Clicking"],
+    ["7s9-H02cQEI","The Kawhi Trade, Year 1: Who's Actually Winning?"],
+    ["TNDuBZCjr10","The Sharpshooter the Clippers Let Get Away"],
+    ["LKXpz58sZFE","Clippers Stat of the Day: 4-5 Home, 0-9 Road"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
