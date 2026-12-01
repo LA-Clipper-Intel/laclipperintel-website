@@ -56,13 +56,24 @@
     },
     {
       "@type": "VideoObject",
-      "name": "Even at Halftime, Minus 90 After: Why Do the Clippers COLLAPSE in Second Halves?",
-      "description": "LA Clipper Intel went through ESPN play-by-play for the Clippers' first 15 games: -6 in first halves, -90 in second halves. Opponents get 45 more shots at the rim after halftime and shoot 57 more free throws.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/s2sjkMUu0Ag/hqdefault.jpg",
-      "uploadDate": "2026-11-26T09:01:49-08:00",
-      "duration": "PT13M2S",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/s2sjkMUu0Ag",
-      "contentUrl": "https://www.youtube.com/watch?v=s2sjkMUu0Ag",
+      "name": "Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?",
+      "description": "0-4 week, 7 straight losses, 4-15. The Clippers led Golden State by 16 and lost on a Gui Santos layup at the buzzer. LA Clipper Intel's Week in Review covers the Rockets, Grizzlies, Pelicans and Warriors losses, six losses after leading by 10 or more, the injury board, trade watch and the week ahead.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Rq3Vk3q6eBE/hqdefault.jpg",
+      "uploadDate": "2026-11-30T14:45:48-08:00",
+      "duration": "PT12M14S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Rq3Vk3q6eBE",
+      "contentUrl": "https://www.youtube.com/watch?v=Rq3Vk3q6eBE",
+      "publisher": { "@id": "https://laclipperintel.com/#organization" }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "4-14 and Sinking: Should the Clippers SELL Everything Before It's Too Late?",
+      "description": "Six straight losses and a 4-14 start. LA Clipper Intel breaks down the Rockets, Grizzlies and Pelicans losses, the paint numbers behind the slide, the case to sell before the Feb. 11 trade deadline versus holding the line, and a fun-GM verdict.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TG7_5KQzp7A/hqdefault.jpg",
+      "uploadDate": "2026-11-28T09:05:52-08:00",
+      "duration": "PT11M17S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/TG7_5KQzp7A",
+      "contentUrl": "https://www.youtube.com/watch?v=TG7_5KQzp7A",
       "publisher": { "@id": "https://laclipperintel.com/#organization" }
     }
   ]
@@ -409,9 +420,9 @@
   }catch(e){}
 
   var takes=[
+    ["Week in Review","Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?","An 0-4 week, seven straight losses and a 4-15 record, capped by a Gui Santos buzzer layup after LA led Golden State by 16. I walk all four games, the stat nobody is counting (six losses after leading by 10 or more), my eye test on Ingram, Garland and Hachimura, plus the trade watch and the week ahead.","https://www.youtube.com/watch?v=Rq3Vk3q6eBE"],
     ["Sell or Hold?","4-14 and Sinking: Should the Clippers Sell Everything?","Six straight losses, and Marc Stein reports LA is a \"certain seller\" before the Feb. 11 deadline. But last year's team started 6-21 and still finished 42-40. I argue both sides, dig into the paint numbers behind the slide, and give my fun-GM verdict.","https://www.youtube.com/watch?v=TG7_5KQzp7A"],
-    ["Second-Half Collapse","Minus 90 After Halftime: Why the Clippers Fold Late","I went through ESPN's play-by-play for the first 15 games: -6 in first halves, -90 in second halves. It isn't turnovers or threes. After the break, opponents get 45 more shots at the rim and 57 more free throws. Here's what I'd change.","https://www.youtube.com/watch?v=s2sjkMUu0Ag"],
-    ["Game Night","Outscored by 37 in Fourth Quarters: Can Ingram Fix It?","Filmed before Ingram's debut: the Clippers had been outscored by 37 in fourth quarters, so I asked whether a real closer flips those late collapses. He debuted with 16 in a 116-104 loss at Houston. Was I right?","https://www.youtube.com/watch?v=EY7TtjxyxlY"]
+    ["Second-Half Collapse","Minus 90 After Halftime: Why the Clippers Fold Late","I went through ESPN's play-by-play for the first 15 games: -6 in first halves, -90 in second halves. It isn't turnovers or threes. After the break, opponents get 45 more shots at the rim and 57 more free throws. Here's what I'd change.","https://www.youtube.com/watch?v=s2sjkMUu0Ag"]
   ];
   document.getElementById('takegrid').innerHTML = takes.map(function(t){
     return '<div class="takecard"><div class="kicker">'+t[0]+'</div><h3>'+t[1]+'</h3><p>'+t[2]+'</p><a class="more" href="'+t[3]+'" target="_blank" rel="noopener">Watch on YouTube →</a></div>';
@@ -463,10 +474,10 @@
   }).join('');
 
   var vids=[
+    ["Rq3Vk3q6eBE","Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?","12:14"],
     ["TG7_5KQzp7A","4-14 and Sinking: Should the Clippers SELL Everything Before It's Too Late?","11:17"],
     ["s2sjkMUu0Ag","Even at Halftime, Minus 90 After: Why Do the Clippers COLLAPSE in Second Halves?","13:02"],
-    ["EY7TtjxyxlY","Outscored by 37 in Fourth Quarters: Can Ingram SAVE the Clippers Tonight?","12:50"],
-    ["G8sHNHm-fOA","4-10 and Desperate: Can Brandon Ingram SAVE the Clippers' Season?","12:02"]
+    ["EY7TtjxyxlY","Outscored by 37 in Fourth Quarters: Can Ingram SAVE the Clippers Tonight?","12:50"]
   ];
   var yp=document.getElementById('yplayer');
   yp.setAttribute('data-yt',vids[0][0]); yp.setAttribute('data-title',vids[0][1]);
