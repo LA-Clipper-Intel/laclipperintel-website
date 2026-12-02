@@ -456,14 +456,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-12-01)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-12-02)
   var reels=[
+    ["4FigBJ4Rob8","Clippers 104, Suns 94: Garland Torches Phoenix"],
+    ["EAd68MS9Hwc","Fun GM: Sell Brook Lopez for a Real First?"],
+    ["fsBjiVslvcw","Fun GM: Trade Brook Lopez to the Lakers?"],
     ["kz6A5lomNQM","6 Losses After Leading by 10+: What Is Happening?"],
     ["SZBZmk2-L4Q","Clippers Blew a 16-Point Lead AGAIN"],
-    ["Up2YaRU62SU","Ingram + Garland: It's Clicking"],
-    ["7s9-H02cQEI","The Kawhi Trade, Year 1: Who's Actually Winning?"],
-    ["TNDuBZCjr10","The Sharpshooter the Clippers Let Get Away"],
-    ["LKXpz58sZFE","Clippers Stat of the Day: 4-5 Home, 0-9 Road"]
+    ["Up2YaRU62SU","Ingram + Garland: It's Clicking"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
