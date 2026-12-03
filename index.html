@@ -56,6 +56,17 @@
     },
     {
       "@type": "VideoObject",
+      "name": "2-for-21 From Three: Is Brandon Ingram the Problem or the Answer?",
+      "description": "Brandon Ingram's first 4 Clippers games, by the data: every shot, every minute and every crunch-time possession from ESPN's play-by-play. Where he is shooting, the Garland and Ingram pairing, who takes the last shot, fun-GM fixes and the verdict.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fnKUF1JJdKc/hqdefault.jpg",
+      "uploadDate": "2026-12-03T09:01:53-08:00",
+      "duration": "PT10M23S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/fnKUF1JJdKc",
+      "contentUrl": "https://www.youtube.com/watch?v=fnKUF1JJdKc",
+      "publisher": { "@id": "https://laclipperintel.com/#organization" }
+    },
+    {
+      "@type": "VideoObject",
       "name": "Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?",
       "description": "0-4 week, 7 straight losses, 4-15. The Clippers led Golden State by 16 and lost on a Gui Santos layup at the buzzer. LA Clipper Intel's Week in Review covers the Rockets, Grizzlies, Pelicans and Warriors losses, six losses after leading by 10 or more, the injury board, trade watch and the week ahead.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Rq3Vk3q6eBE/hqdefault.jpg",
@@ -63,17 +74,6 @@
       "duration": "PT12M14S",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Rq3Vk3q6eBE",
       "contentUrl": "https://www.youtube.com/watch?v=Rq3Vk3q6eBE",
-      "publisher": { "@id": "https://laclipperintel.com/#organization" }
-    },
-    {
-      "@type": "VideoObject",
-      "name": "4-14 and Sinking: Should the Clippers SELL Everything Before It's Too Late?",
-      "description": "Six straight losses and a 4-14 start. LA Clipper Intel breaks down the Rockets, Grizzlies and Pelicans losses, the paint numbers behind the slide, the case to sell before the Feb. 11 trade deadline versus holding the line, and a fun-GM verdict.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/TG7_5KQzp7A/hqdefault.jpg",
-      "uploadDate": "2026-11-28T09:05:52-08:00",
-      "duration": "PT11M17S",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/TG7_5KQzp7A",
-      "contentUrl": "https://www.youtube.com/watch?v=TG7_5KQzp7A",
       "publisher": { "@id": "https://laclipperintel.com/#organization" }
     }
   ]
@@ -420,9 +420,9 @@
   }catch(e){}
 
   var takes=[
+    ["Ingram Deep Dive","2-for-21 From Three: Is Brandon Ingram the Problem or the Answer?","Brandon Ingram's first four Clippers games, by the data: every shot, every minute and every crunch-time possession from ESPN's play-by-play. Where he's shooting, the Garland-Ingram pairing, who should take the last shot, and my fun-GM fixes before I hand down a verdict.","https://www.youtube.com/watch?v=fnKUF1JJdKc"],
     ["Week in Review","Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?","An 0-4 week, seven straight losses and a 4-15 record, capped by a Gui Santos buzzer layup after LA led Golden State by 16. I walk all four games, the stat nobody is counting (six losses after leading by 10 or more), my eye test on Ingram, Garland and Hachimura, plus the trade watch and the week ahead.","https://www.youtube.com/watch?v=Rq3Vk3q6eBE"],
-    ["Sell or Hold?","4-14 and Sinking: Should the Clippers Sell Everything?","Six straight losses, and Marc Stein reports LA is a \"certain seller\" before the Feb. 11 deadline. But last year's team started 6-21 and still finished 42-40. I argue both sides, dig into the paint numbers behind the slide, and give my fun-GM verdict.","https://www.youtube.com/watch?v=TG7_5KQzp7A"],
-    ["Second-Half Collapse","Minus 90 After Halftime: Why the Clippers Fold Late","I went through ESPN's play-by-play for the first 15 games: -6 in first halves, -90 in second halves. It isn't turnovers or threes. After the break, opponents get 45 more shots at the rim and 57 more free throws. Here's what I'd change.","https://www.youtube.com/watch?v=s2sjkMUu0Ag"]
+    ["Sell or Hold?","4-14 and Sinking: Should the Clippers Sell Everything?","Six straight losses, and Marc Stein reports LA is a \"certain seller\" before the Feb. 11 deadline. But last year's team started 6-21 and still finished 42-40. I argue both sides, dig into the paint numbers behind the slide, and give my fun-GM verdict.","https://www.youtube.com/watch?v=TG7_5KQzp7A"]
   ];
   document.getElementById('takegrid').innerHTML = takes.map(function(t){
     return '<div class="takecard"><div class="kicker">'+t[0]+'</div><h3>'+t[1]+'</h3><p>'+t[2]+'</p><a class="more" href="'+t[3]+'" target="_blank" rel="noopener">Watch on YouTube →</a></div>';
@@ -474,10 +474,10 @@
   }).join('');
 
   var vids=[
+    ["fnKUF1JJdKc","2-for-21 From Three: Is Brandon Ingram the Problem or the Answer?","10:23"],
     ["Rq3Vk3q6eBE","Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?","12:14"],
     ["TG7_5KQzp7A","4-14 and Sinking: Should the Clippers SELL Everything Before It's Too Late?","11:17"],
-    ["s2sjkMUu0Ag","Even at Halftime, Minus 90 After: Why Do the Clippers COLLAPSE in Second Halves?","13:02"],
-    ["EY7TtjxyxlY","Outscored by 37 in Fourth Quarters: Can Ingram SAVE the Clippers Tonight?","12:50"]
+    ["s2sjkMUu0Ag","Even at Halftime, Minus 90 After: Why Do the Clippers COLLAPSE in Second Halves?","13:02"]
   ];
   var yp=document.getElementById('yplayer');
   yp.setAttribute('data-yt',vids[0][0]); yp.setAttribute('data-title',vids[0][1]);
