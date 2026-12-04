@@ -456,14 +456,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-12-03)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-12-04)
   var reels=[
+    ["6FUquLAzRfY","Ingram's 65 Shots: Only 11 at the Rim"],
+    ["XH-poPWKTAs","Brandon Ingram: Problem or Answer?"],
+    ["iXGlr_JNDUI","Fun GM: Should the Clippers Trade Derrick Jones Jr?"],
     ["zNkHSeXV0tw","Timberwolves 124, Clippers 122: Blew a 24-Point Lead"],
-    ["uxlY_sxhHQw","Clippers vs Timberwolves Preview: No Ant, Clips Go for Two Straight"],
     ["M23fJzp58ug","Ex-Clippers Watch: Randy Foye, the Bridge to Lob City"],
-    ["4FigBJ4Rob8","Clippers 104, Suns 94: Garland Torches Phoenix"],
-    ["EAd68MS9Hwc","Fun GM: Sell Brook Lopez for a Real First?"],
-    ["kz6A5lomNQM","6 Losses After Leading by 10+: What Is Happening?"]
+    ["4FigBJ4Rob8","Clippers 104, Suns 94: Garland Torches Phoenix"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
