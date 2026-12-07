@@ -456,14 +456,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-12-05)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-12-07)
   var reels=[
+    ["FHDXLyWa8jk","Timberwolves 105, Clippers 104: 24 Turnovers Sink Clippers"],
+    ["kuyEHDswOGQ","The Ex-Clipper Who Just Beat Us"],
+    ["lFupdWkClec","My Fun GM Take: 30 Minutes for Keaton Wagler"],
+    ["RHuhdm3PTNg","The Biggest Comeback in Clippers History"],
     ["MLMwtvdkdqM","7 Losses After Leading by 10+"],
-    ["GU2lX520lT4","Fun GM Verdict: Is Kris Dunn Trade Bait?"],
-    ["n6yVePLFdEA","Up 23 at Half, Lost by 2: Is Wagler the Way Out?"],
-    ["5e_tMb4X6SM","Keaton Wagler's Career-High 29"],
-    ["0A6qQ0TXMYc","My Verdict: Give Ingram Until Christmas"],
-    ["8ssS5tM1YjI","The Night PG Erased a 22-Point Deficit"]
+    ["GU2lX520lT4","Fun GM Verdict: Is Kris Dunn Trade Bait?"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
