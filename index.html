@@ -456,14 +456,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-12-09)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-12-10)
   var reels=[
+    ["U07Z0tJrOyU","On This Day 1986: Clippers Shock Seattle at 4-15"],
+    ["-Zn8Dp_bR5A","Ex-Clippers Watch: Malik Sealy, the Forgotten Starting Wing"],
+    ["e9JsiKEbSVU","Fun GM Verdict: Teams Are Already Calling About Lopez and DJJ"],
+    ["q1YTq_74Hno","On This Day: Clippers Blow Out the Lakers 109-84 (1994)"],
     ["F6MCHRFZkAA","Fun GM Verdict: Why Isaiah Jackson Is a KEEPER"],
-    ["F6w5qwyKIFs","Fun GM Verdict: Brandon Ingram's 35 Points Weren't Enough"],
-    ["u3c4pVWxpko","Ex-Clippers Watch: JaMychal Green's Forgotten Clippers Run"],
-    ["xflP4QU8QCk","Fun GM Verdict: The Clippers' Closer Problem"],
-    ["GLEwNkswzlA","On This Day: Norm Nixon's 16-Assist Night"],
-    ["FHDXLyWa8jk","Timberwolves 105, Clippers 104: 24 Turnovers Sink Clippers"]
+    ["F6w5qwyKIFs","Fun GM Verdict: Brandon Ingram's 35 Points Weren't Enough"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
