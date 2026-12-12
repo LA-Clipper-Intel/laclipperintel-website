@@ -56,6 +56,17 @@
     },
     {
       "@type": "VideoObject",
+      "name": "5-18 and Every Loss Helps OKC: Should the Clippers Even Tank?",
+      "description": "At 5-18, the third-worst record in the NBA, every Clippers loss helps Oklahoma City because of the 2027 pick-swap chain from the Harden and Kawhi trades. LA Clipper Intel's fun GM verdict on tanking, the trade board, the Rockets loss, Baba Miller's 16-point fourth quarter and the road trip ahead.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tP8hEb_upJ4/hqdefault.jpg",
+      "uploadDate": "2026-12-12T09:03:31-08:00",
+      "duration": "PT11M12S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/tP8hEb_upJ4",
+      "contentUrl": "https://www.youtube.com/watch?v=tP8hEb_upJ4",
+      "publisher": { "@id": "https://laclipperintel.com/#organization" }
+    },
+    {
+      "@type": "VideoObject",
       "name": "Up 23 at Half, Lost by 2: Is Keaton Wagler the Clippers' Way Out?",
       "description": "Up 23 at halftime, lost by 2: per the AP, the 124-122 loss to Minnesota was the biggest blown halftime lead in Clippers history. Rookie Keaton Wagler scored a career-high 29. LA Clipper Intel's Week in Review covers the collapse pattern, both sides of the Wagler debate, the Dec. 15 trade window, the mailbag and the rematch at Minnesota.",
       "thumbnailUrl": "https://i.ytimg.com/vi/lnED5j9V_gE/hqdefault.jpg",
@@ -63,17 +74,6 @@
       "duration": "PT12M50S",
       "embedUrl": "https://www.youtube-nocookie.com/embed/lnED5j9V_gE",
       "contentUrl": "https://www.youtube.com/watch?v=lnED5j9V_gE",
-      "publisher": { "@id": "https://laclipperintel.com/#organization" }
-    },
-    {
-      "@type": "VideoObject",
-      "name": "2-for-21 From Three: Is Brandon Ingram the Problem or the Answer?",
-      "description": "Brandon Ingram's first 4 Clippers games, by the data: every shot, every minute and every crunch-time possession from ESPN's play-by-play. Where he is shooting, the Garland and Ingram pairing, who takes the last shot, fun-GM fixes and the verdict.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/fnKUF1JJdKc/hqdefault.jpg",
-      "uploadDate": "2026-12-03T09:01:53-08:00",
-      "duration": "PT10M23S",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/fnKUF1JJdKc",
-      "contentUrl": "https://www.youtube.com/watch?v=fnKUF1JJdKc",
       "publisher": { "@id": "https://laclipperintel.com/#organization" }
     }
   ]
@@ -420,9 +420,9 @@
   }catch(e){}
 
   var takes=[
+    ["Fun GM Verdict","5-18 and Every Loss Helps OKC: Should the Clippers Even Tank?","5-18 is the third-worst record in the NBA, and thanks to the 2027 pick-swap chain from the Harden and Kawhi trades, every Clippers loss is a gift to Oklahoma City. I lay out the pick ledger, both sides of the tank debate and my fun GM verdict, then hit the trade board, the Rockets loss, Baba Miller's 16-point fourth and the road trip ahead.","https://www.youtube.com/watch?v=tP8hEb_upJ4"],
     ["Week in Review","Up 23 at Half, Lost by 2: Is Keaton Wagler the Clippers' Way Out?","Per the AP, Wednesday's 124-122 loss in Minnesota was the biggest blown halftime lead in Clippers history. In the middle of it, 19-year-old rookie Keaton Wagler dropped a career-high 29. At 5-16, is it time to hand the kid the keys? I walk the week, the collapse pattern, both sides of the Wagler debate, the Dec. 15 trade window and Sunday's rematch.","https://www.youtube.com/watch?v=lnED5j9V_gE"],
-    ["Ingram Deep Dive","2-for-21 From Three: Is Brandon Ingram the Problem or the Answer?","Brandon Ingram's first four Clippers games, by the data: every shot, every minute and every crunch-time possession from ESPN's play-by-play. Where he's shooting, the Garland-Ingram pairing, who should take the last shot, and my fun-GM fixes before I hand down a verdict.","https://www.youtube.com/watch?v=fnKUF1JJdKc"],
-    ["Week in Review","Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?","An 0-4 week, seven straight losses and a 4-15 record, capped by a Gui Santos buzzer layup after LA led Golden State by 16. I walk all four games, the stat nobody is counting (six losses after leading by 10 or more), my eye test on Ingram, Garland and Hachimura, plus the trade watch and the week ahead.","https://www.youtube.com/watch?v=Rq3Vk3q6eBE"]
+    ["Ingram Deep Dive","2-for-21 From Three: Is Brandon Ingram the Problem or the Answer?","Brandon Ingram's first four Clippers games, by the data: every shot, every minute and every crunch-time possession from ESPN's play-by-play. Where he's shooting, the Garland-Ingram pairing, who should take the last shot, and my fun-GM fixes before I hand down a verdict.","https://www.youtube.com/watch?v=fnKUF1JJdKc"]
   ];
   document.getElementById('takegrid').innerHTML = takes.map(function(t){
     return '<div class="takecard"><div class="kicker">'+t[0]+'</div><h3>'+t[1]+'</h3><p>'+t[2]+'</p><a class="more" href="'+t[3]+'" target="_blank" rel="noopener">Watch on YouTube →</a></div>';
@@ -456,14 +456,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-12-10)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-12-12)
   var reels=[
+    ["vty9fYHyYJ0","Baba Miller's Breakout: 16 Points on 6-of-7 in Just 14 Minutes"],
+    ["83NEW4nedb8","Kris Dunn's Road From the G League to Every-Night Starter"],
+    ["s5YX4Bda49w","Ex-Clippers Watch: Loy Vaught Carried Us to the Playoffs Alone"],
     ["PwxExqy_F0U","Clippers 113, Rockets 127: Buried by a 40-Point First"],
     ["U07Z0tJrOyU","On This Day 1986: Clippers Shock Seattle at 4-15"],
-    ["-Zn8Dp_bR5A","Ex-Clippers Watch: Malik Sealy, the Forgotten Starting Wing"],
-    ["e9JsiKEbSVU","Fun GM Verdict: Teams Are Already Calling About Lopez and DJJ"],
-    ["q1YTq_74Hno","On This Day: Clippers Blow Out the Lakers 109-84 (1994)"],
-    ["F6MCHRFZkAA","Fun GM Verdict: Why Isaiah Jackson Is a KEEPER"]
+    ["-Zn8Dp_bR5A","Ex-Clippers Watch: Malik Sealy, the Forgotten Starting Wing"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
@@ -474,10 +474,10 @@
   }).join('');
 
   var vids=[
+    ["tP8hEb_upJ4","5-18 and Every Loss Helps OKC: Should the Clippers Even Tank?","11:12"],
     ["lnED5j9V_gE","Up 23 at Half, Lost by 2: Is Keaton Wagler the Clippers' Way Out?","12:50"],
     ["fnKUF1JJdKc","2-for-21 From Three: Is Brandon Ingram the Problem or the Answer?","10:23"],
-    ["Rq3Vk3q6eBE","Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?","12:14"],
-    ["TG7_5KQzp7A","4-14 and Sinking: Should the Clippers SELL Everything Before It's Too Late?","11:17"]
+    ["Rq3Vk3q6eBE","Blew a 16-Point Lead AGAIN: Can the Clippers Stop the Bleeding?","12:14"]
   ];
   var yp=document.getElementById('yplayer');
   yp.setAttribute('data-yt',vids[0][0]); yp.setAttribute('data-title',vids[0][1]);
