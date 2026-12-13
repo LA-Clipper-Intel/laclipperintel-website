@@ -456,14 +456,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-12-12)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-12-13)
   var reels=[
+    ["TmQrGdI4Dlo","Where the Clippers' 2027 Pick Lands (Dec 12)"],
+    ["watnHAe5x7I","Keaton Wagler's Slump Before the Trust: Rookie Report"],
+    ["0K20-cNFKYk","5-18 and Every Loss Helps OKC?"],
     ["vty9fYHyYJ0","Baba Miller's Breakout: 16 Points on 6-of-7 in Just 14 Minutes"],
     ["83NEW4nedb8","Kris Dunn's Road From the G League to Every-Night Starter"],
-    ["s5YX4Bda49w","Ex-Clippers Watch: Loy Vaught Carried Us to the Playoffs Alone"],
-    ["PwxExqy_F0U","Clippers 113, Rockets 127: Buried by a 40-Point First"],
-    ["U07Z0tJrOyU","On This Day 1986: Clippers Shock Seattle at 4-15"],
-    ["-Zn8Dp_bR5A","Ex-Clippers Watch: Malik Sealy, the Forgotten Starting Wing"]
+    ["s5YX4Bda49w","Ex-Clippers Watch: Loy Vaught Carried Us to the Playoffs Alone"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
