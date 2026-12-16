@@ -456,14 +456,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed 2026-12-15)
+  // Real channel videos (verified via channel RSS + oEmbed 2026-12-16)
   var reels=[
+    ["306sGwzgDKc","Should the Clippers SELL Everything? | The Sell-Off Ep. 1"],
+    ["_Okp7T3Am-U","On This Day: Kobe Bryant's Dad Led the Clippers in Scoring (Dec 15, 1981)"],
     ["jWu0TTKe3t0","My Fun GM Verdict: Why the Clippers Keep Collapsing"],
     ["Pwjc1sIzk_I","Clippers: +19 First Halves, -155 Second Halves"],
     ["nYMl3_NrfFI","Up 24 and Lost AGAIN: Clippers 5-19"],
-    ["lqNd0fxqvoI","On This Day: Clippers Survive Jack Sikma's 31 (Dec 14, 1980)"],
-    ["4Z1ELuzR0f0","Ex-Clippers Watch: Swen Nater Led the NBA in Rebounding"],
-    ["cuMjYKTcttU","Quentin Richardson: The Clipper Who Scored 44 and Got His Own Documentary"]
+    ["lqNd0fxqvoI","On This Day: Clippers Survive Jack Sikma's 31 (Dec 14, 1980)"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
