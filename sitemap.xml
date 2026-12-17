@@ -36,6 +36,18 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://laclipperintel.com/watch/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://laclipperintel.com/watch/the-sell-off-ep-1-should-the-clippers-sell-everything/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 <!-- GAMES:SITEMAP:START -->
   <url>
     <loc>https://laclipperintel.com/games/</loc>
