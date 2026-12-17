@@ -114,6 +114,8 @@
   .ttag .dot{width:6px; height:6px; border-radius:50%; background:#241900; animation:pulse 1.3s infinite;}
   @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.2;}}
   .ttrack{display:flex; white-space:nowrap; animation:scroll 40s linear infinite; padding:7px 0; font-size:.82rem;}
+  .ticker:hover .ttrack,.ticker:focus-within .ttrack{animation-play-state:paused;}
+  .ttrack span.hot b{color:#fff; background:var(--red,#C8102E); padding:1px 6px; border-radius:3px;}
   @media (prefers-reduced-motion:reduce){.ttrack{animation:none; overflow-x:auto;} .ttag .dot{animation:none;}}
   .ttrack span{padding:0 24px; border-right:1px solid var(--line);}
   .ttrack b{color:var(--gold); margin-right:8px; font-family:'JetBrains Mono';}
@@ -322,7 +324,7 @@
     <div class="breaking-banner">
       <span class="btag">Trade · Gordon</span>
       <h3>Clippers Land Aaron Gordon, Zeke Nnaji And A 2031 First From Denver</h3>
-      <p>The Clippers agreed Wednesday night to send Rui Hachimura, Derrick Jones Jr. and Kris Dunn to the Nuggets for Aaron Gordon, Zeke Nnaji, Cleveland's 2031 first-round pick and Sacramento's 2032 second-rounder, per ESPN's Shams Charania and the AP. Fun GM take: at 5-20, flipping three expiring deals for a first-round pick plus a 2023 champion is exactly the kind of retool move this front office needed to make. Now let's see if Gordon is a building block or the next chip on the trade board.</p>
+      <p>The Clippers agreed Wednesday night to send Rui Hachimura, Derrick Jones Jr. and Kris Dunn to the Nuggets for Aaron Gordon, Zeke Nnaji, Cleveland's 2031 first-round pick and Sacramento's 2032 second-rounder, per ESPN's Shams Charania and the AP. Fun GM take: at 5-20, flipping two expiring deals and Hachimura's team-option year for a first-round pick plus a 2023 champion is exactly the kind of retool move this front office needed to make. Now let's see if Gordon is a building block or the next chip on the trade board.</p>
       <a class="more" href="https://www.youtube.com/@LAClipperIntel?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube for the breakdown →</a>
     </div>
     <div class="takegrid" id="takegrid"></div>
@@ -429,7 +431,8 @@
   }).join('');
 
   var wire=[
-    ["Now","The Clippers agree to trade Rui Hachimura, Derrick Jones Jr. and Kris Dunn to the Nuggets for Aaron Gordon, Zeke Nnaji, Cleveland's 2031 first-round pick and Sacramento's 2032 second-round pick, ESPN's Shams Charania reported Wednesday night, per AP. The deal drops Denver below the second apron; Gordon, a member of the Nuggets' 2023 title team, has three years and nearly $104 million left on his contract, per AP. LA is 5-20 after losing 12 of its last 13."],
+    ["Welcome to LA","Aaron Gordon is a Clipper! LA lands Gordon, Zeke Nnaji, Cleveland's 2031 first-round pick and Sacramento's 2032 second-rounder from Denver (ESPN's Shams Charania, AP)",1],
+    ["Farewell","Thank you, Rui Hachimura, Derrick Jones Jr. and Kris Dunn, all headed to the Nuggets in the Gordon deal. Thanks for the buckets, the defense and the grit",1],
     ["Yesterday","Brandon Miller posts 23 points and 13 rebounds as the Hornets beat the Clippers 109-86 in Charlotte on Dec 16, per ESPN and AP, snapping Charlotte's 17-game losing streak against LA dating to 2017; the Clippers drop to 5-20 (1-13 on the road) with a fifth straight loss and 12 losses in their last 13. Charlotte opens the third quarter on a 10-0 run after a 48-47 halftime lead and Miller scores 14 in the period. Rookie Keaton Wagler leads LA with 14, Brandon Ingram adds 12."],
     ["2d","Former NBA assistant Damon Jones obtained nonpublic injury information from Clippers coach Ty Lue and sold it to bettors without Lue's knowledge, according to a federal prosecutors' sentencing memo filed Dec 15 in the Eastern District of New York, per ESPN. Prosecutors did not name Lue but identified the source as the Clippers' coach at the time, a \"close friend\" of Jones. Jones has pleaded guilty to wire fraud conspiracy and is set to be sentenced Jan. 6; the Clippers did not immediately respond to ESPN's request for comment."],
     ["Dec 13","Victor Wembanyama scores 46 with 15 rebounds and 8 assists as the Spurs rally from 24 down to beat the Clippers 111-106 in overtime in San Antonio on Dec 13, per ESPN; LA drops to 5-19 (1-12 on the road). The Clippers score 36 in the first quarter but just 15 in the third, commit 19 turnovers and are outscored 23-8 on fast breaks. Darius Garland leads with 28 points and 7 assists, Brandon Ingram adds 22 and Derrick Jones Jr. 16 on 4-of-5 from three."],
@@ -437,9 +440,12 @@
     ["Dec 6","Jonathan Kuminga's driving dunk with 6.4 seconds left lifts the Timberwolves past the Clippers 105-104 in Minneapolis on Dec 6, per ESPN and AP, four nights after Minnesota's comeback win at Intuit Dome; LA drops to 5-17. Brandon Ingram scores 35 on 12-of-21 shooting, but an Ingram step out of bounds with LA up 104-103 sets up the winner, Brook Lopez misses a 25-footer at the horn, and the Clippers commit 24 turnovers. Darius Garland adds 16 points and 7 assists."],
     ["Dec 2","Bones Hyland hits a fallaway jumper with 0.6 seconds left and the Timberwolves stun the Clippers 124-122 at Intuit Dome on Dec 2, per ESPN and AP, rallying from 23 down at halftime, the biggest blown halftime lead in Clippers history; LA drops to 5-16. Rookie Keaton Wagler scores a career-high 29 off the bench, Derrick Jones Jr. adds 27 and Brook Lopez 26 with 11 rebounds, while Hyland finishes with 32 for Minnesota."],
   ];
-  document.getElementById('ttrack').innerHTML = wire.map(function(w){return '<span><b>'+w[0]+'</b>'+w[1]+'</span>';}).concat(
-    wire.map(function(w){return '<span><b>'+w[0]+'</b>'+w[1]+'</span>';})
-  ).join('');
+  var tt=document.getElementById('ttrack');
+  function tItem(w){return '<span'+(w[2]?' class="hot"':'')+'><b>'+w[0]+'</b>'+w[1]+'</span>';}
+  tt.innerHTML = wire.map(tItem).concat(wire.map(tItem)).join('');
+  // Readable speed: ~70px/s whatever the text length (was a fixed 40s loop, ~500px/s)
+  function tSpeed(){var half=tt.scrollWidth/2; if(half>0) tt.style.animationDuration=Math.max(30,Math.round(half/70))+'s';}
+  tSpeed(); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(tSpeed);
 
   var PLAY='<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>';
   function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
