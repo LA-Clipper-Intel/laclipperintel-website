@@ -420,12 +420,12 @@
   }catch(e){}
 
   var takes=[
-    ["The Sell-Off Ep. 1","Should the Clippers SELL Everything?","5-19, no first-round picks of their own from 2029 to 2033, and about $42M in expiring deals (Strus, Jones Jr., Lopez, Dunn) as the Dec 15 trade window opens. I tier every chip on the board: sell now, sell for the right price, or keep. The price I'd demand as GM, what I'd walk away from, and my call. Ep. 2 next Tuesday: is Brook Lopez worth a first?","https://www.youtube.com/watch?v=CKTrrvmmzvQ"],
+    ["The Sell-Off Ep. 1","Should the Clippers SELL Everything?","5-19, no first-round picks of their own from 2029 to 2033, and about $42M in expiring deals (Strus, Jones Jr., Lopez, Dunn) as the Dec 15 trade window opens. I tier every chip on the board: sell now, sell for the right price, or keep. The price I'd demand as GM, what I'd walk away from, and my call. Ep. 2 next Tuesday: is Brook Lopez worth a first?","https://www.youtube.com/watch?v=CKTrrvmmzvQ","/watch/the-sell-off-ep-1-should-the-clippers-sell-everything/"],
     ["Week in Review","Up 24 and Lost AGAIN: Why Do the Clippers Keep Collapsing?","Up 24 in San Antonio, and they lost in overtime. That's the second 24-point lead blown in 12 days, a four-game skid and a 5-19 record. I break down the Spurs and Rockets losses, the second-half splits (my math from ESPN data: first halves +19, second halves -155), the turnovers and fast breaks, the eye test on Garland, Ingram and Jones Jr., my fun GM verdict and the week ahead at CHA, at MIA, IND and DEN.","https://www.youtube.com/watch?v=ZN2IurW_KYo"],
     ["Fun GM Verdict","5-18 and Every Loss Helps OKC: Should the Clippers Even Tank?","5-18 is the third-worst record in the NBA, and thanks to the 2027 pick-swap chain from the Harden and Kawhi trades, every Clippers loss is a gift to Oklahoma City. I lay out the pick ledger, both sides of the tank debate and my fun GM verdict, then hit the trade board, the Rockets loss, Baba Miller's 16-point fourth and the road trip ahead.","https://www.youtube.com/watch?v=tP8hEb_upJ4"]
   ];
   document.getElementById('takegrid').innerHTML = takes.map(function(t){
-    return '<div class="takecard"><div class="kicker">'+t[0]+'</div><h3>'+t[1]+'</h3><p>'+t[2]+'</p><a class="more" href="'+t[3]+'" target="_blank" rel="noopener">Watch on YouTube →</a></div>';
+    return '<div class="takecard"><div class="kicker">'+t[0]+'</div><h3>'+t[1]+'</h3><p>'+t[2]+'</p><a class="more" href="'+t[3]+'" target="_blank" rel="noopener">Watch on YouTube →</a>'+(t[4]?'<a class="more" href="'+t[4]+'">Read the breakdown →</a>':'')+'</div>';
   }).join('');
 
   var wire=[
