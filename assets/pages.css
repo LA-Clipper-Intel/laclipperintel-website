@@ -59,6 +59,7 @@ section{padding:26px 0;}
 .tag.watch{background:rgba(205,170,102,.15); color:var(--gold); border-color:var(--gold);}
 
 .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--surface);}
+.tablewrap.spaced{margin-top:16px;}
 table{width:100%; border-collapse:collapse; font-size:.88rem;}
 th,td{text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); vertical-align:top;}
 th{font-family:'JetBrains Mono',monospace; font-size:.68rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); background:var(--surface-2); white-space:nowrap;}
