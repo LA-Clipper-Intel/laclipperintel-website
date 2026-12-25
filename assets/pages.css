@@ -119,3 +119,4 @@ table.box tr.dnp td{color:var(--muted); font-size:.8rem;}
 .pos{color:var(--muted); font-size:.72rem; font-weight:500;}
 td a:not(.tag){color:var(--gold);}
 tr.past td:has(a.tag){opacity:1;}
+#chips td{vertical-align:middle;}
