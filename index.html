@@ -348,6 +348,7 @@
       <br><a class="more" href="/players/brandon-ingram/">Brandon Ingram: stats, game log and contract →</a>
       <br><a class="more" href="/players/brook-lopez/">Brook Lopez: stats, contract and trade rumors →</a>
       <br><a class="more" href="/players/max-strus/">Max Strus: stats, contract and trade rumors →</a>
+      <br><a class="more" href="/players/bradley-beal/">Bradley Beal: injury update and contract →</a>
       <br><a class="more" href="/players/keaton-wagler/">Keaton Wagler: rookie stats and contract →</a>
       <br><a class="more" href="/2027-pick/">Who owns the Clippers' 2027 first-round pick? →</a>
     </div>
@@ -460,14 +461,14 @@
     if(b && b.tagName==='BUTTON' && !b.querySelector('iframe')){embed(b,b.getAttribute('data-yt'));}
   });
 
-  // Real channel videos (verified via channel RSS + oEmbed + /shorts/ 200, 2026-12-28)
+  // Real channel videos (verified via channel RSS + oEmbed + /shorts/ 200, 2026-12-29)
   var reels=[
+    ["sXEfXCFhcTQ","The Clippers Luck Test: 6 Wins or 8?"],
+    ["nj_h9nTRHGc","Unlucky or Just BAD? My Clippers Verdict"],
     ["5Mq2e8FDSYs","76ers 119, Clippers 117: Lost at the Free Throw Line"],
+    ["EDdo5Yu_2_E","On This Day (Dec 28, 1982): Hawks Outlast Clippers 123-113"],
     ["dpJGmQTZJjM","The Brook Lopez Number: +22 and -17"],
-    ["J7BUKlCsQAA","Blake Griffin: Missed His Rookie Year, Then Built Lob City"],
-    ["3vBnjXQGm2I","Clippers 100, Grizzlies 122: Buried in the Paint"],
-    ["5FQyxTScl4I","Which Clippers Are REAL? My Verdict"],
-    ["kq3_VZ92E5o","Clipper Debate: Keep Aaron Gordon or Trade Him by Feb 11?"]
+    ["J7BUKlCsQAA","Blake Griffin: Missed His Rookie Year, Then Built Lob City"]
   ];
   document.getElementById('reelrow').innerHTML = reels.map(function(r){
     return '<button type="button" class="reel" data-yt="'+r[0]+'" data-title="'+esc(r[1])+'" aria-label="Play: '+esc(r[1])+'">'+
