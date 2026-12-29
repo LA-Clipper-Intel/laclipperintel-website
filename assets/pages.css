@@ -41,6 +41,15 @@ section{padding:26px 0;}
 .section-head span{color:var(--muted); font-family:'JetBrains Mono'; font-size:.72rem; text-transform:uppercase;}
 .prose p{color:var(--muted); max-width:72ch; margin:0 0 14px;}
 .prose h3{font-size:1.05rem; margin:22px 0 6px;}
+article.prose h2{font-family:'Oswald',system-ui,sans-serif; font-size:1.35rem; letter-spacing:.02em; text-transform:uppercase; margin:8px 0 12px;}
+article.prose a{color:var(--gold);}
+article.prose ul,article.prose ol{color:var(--muted); max-width:72ch; margin:0 0 14px; padding-left:1.25em;}
+article.prose li{margin:0 0 8px;}
+article.prose hr{border:0; border-top:1px solid var(--line); margin:22px 0; max-width:72ch;}
+article.prose strong{color:var(--text);}
+article.prose em{color:var(--text);}
+.issue-art{max-width:540px; margin:0 0 18px; border-radius:16px; overflow:hidden; border:1px solid var(--line);}
+.issue-art img{width:100%; height:auto;}
 .note{color:var(--muted); font-size:.78rem; margin:12px 0 0;}
 .note a{color:var(--gold);}
 
